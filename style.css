@@ -1,0 +1,494 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5f8;
+    color: #593747;
+    overflow-x: hidden;
+    /* Romantic Background Image */
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(223, 187, 214, 0.94);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 2px 15px rgba(210, 90, 130, 0.10);
+
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    font-weight: bold;
+    color: #d94f80;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ff69a4;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #593747;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e75480;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #e75480;
+    bottom: -7px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #d94f80;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(255, 220, 235, 0.65),
+            rgba(255, 240, 245, 0.80)
+        ),
+        url("images/background.jpg") center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 110px 30px 50px;
+}
+
+.hero-content {
+    animation: fadeIn 1.5s ease;
+}
+
+.small-text {
+    color: #d45b85;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 8vw, 85px);
+    color: #d94f80;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.main-btn,
+.surprise-btn {
+    background: #e96b96;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.main-btn:hover,
+.surprise-btn:hover {
+    background: #c83f70;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   GENERAL SECTION TITLES
+========================= */
+
+section:not(.hero) {
+    padding: 90px 8%;
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #df6790;
+    font-size: 14px;
+}
+
+.section-title h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #d94f80;
+    margin: 12px 0;
+}
+
+.section-title p {
+    font-size: 14px;
+}
+
+
+/* =========================
+   ABOUT / REASONS SECTION
+========================= */
+
+.reasons-section {
+    background: #ffeaf1;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.reason-card {
+    background: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(210, 90, 130, 0.08);
+    transition: 0.3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px);
+}
+
+.reason-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.reason-card h3 {
+    color: #d94f80;
+    margin-bottom: 10px;
+}
+
+.reason-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery-section {
+    background: #fff5f8;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(-2deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.photo-card p {
+    padding: 15px 5px;
+    text-align: center;
+    color: #d94f80;
+    font-size: 14px;
+}
+
+
+/* =========================
+   LOVE LETTER SECTION
+========================= */
+
+.letter-section {
+    background: #ffeaf1;
+}
+
+.letter-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 45px;
+
+    background: white;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(210, 90, 130, 0.12);
+
+    line-height: 2;
+}
+
+.letter-icon {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.letter-card h3 {
+    color: #d94f80;
+    margin-bottom: 15px;
+}
+
+.letter-card p {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.signature {
+    color: #d94f80;
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px !important;
+}
+
+
+/* =========================
+   SURPRISE SECTION
+========================= */
+
+.surprise-section {
+    background: linear-gradient(135deg, #ffe0eb, #fff0f5);
+    text-align: center;
+}
+
+.surprise-message {
+    display: none;
+    margin: 30px auto 0;
+    color: #d94f80;
+    animation: fadeIn 1s ease;
+}
+
+.surprise-message h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+}
+
+.surprise-message p {
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ef85a8;
+    pointer-events: none;
+
+    animation: floatUp 6s linear forwards;
+
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    background: #d94f80;
+    color: white;
+    padding: 30px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.copyright {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        flex-direction: column;
+        gap: 25px;
+
+        padding: 25px;
+
+        background: #fff5f8;
+
+        box-shadow: 0 8px 15px rgba(210, 90, 130, 0.10);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .reasons-grid,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .letter-card {
+        padding: 25px;
+    }
+
+    section:not(.hero) {
+        padding: 65px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 43px;
+    }
+
+    .photo-card img {
+        height: 350px;
+    }
+
+}
